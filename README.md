@@ -1,209 +1,33 @@
-<!--
-<div align="center">
-  <a href="#">
-    <img 
-      width="100%" 
-      src="https://capsule-render.vercel.app/api?type=waving&color=FFA500&height=120&section=header&text=&fontSize=30&fontColor=000000&animation=twinkling"
-    />
-  </a>
-  <br>
--->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=danrleyof&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=danrleyof&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="100%" alt="Danrley Silva's pixel studio" />
+</picture>
 
-<!--
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=80&section=footer"
-    width="100%" 
-  />
-</p>
--->
+<sub>The window shows the weather in Brazil (Brasil) [&lt; &gt;] right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
+<a href="https://github.com/danrleyof">GitHub</a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=danrleyof&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=danrleyof&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="100%" alt="About Danrley Silva: Soft. Engineering Student" />
+</picture>
 
-<!-- MasterHead -->
-<a href="https://github.com/danrleyof/danrleyof/blob/main/back7.gif">
-  <img src="https://github.com/danrleyof/danrleyof/blob/main/back7.gif" alt="Fallout GIF" style="width:auto; height:auto"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=danrleyof&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" />
+  <img src="https://www.gitskins.com/api/section/pixel-hud?username=danrleyof&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=danrleyof&title=%3E+Projects&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=danrleyof&title=%3E+Projects&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="100%" alt="Projects" />
+</picture>
 
+<a href="https://github.com/danrleyof/pac22-browser"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=danrleyof&i=0&r=pac22-browser&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" /><img src="https://www.gitskins.com/api/section/pixel-card?username=danrleyof&i=0&r=pac22-browser&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="49%" alt="pac22-browser: Pac22 Browser ( Open Source ) Baseado em ( PySide6 + Qt Engine )" /></picture></a> <a href="https://github.com/danrleyof/Cloud-Fragment"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=danrleyof&i=1&r=Cloud-Fragment&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" /><img src="https://www.gitskins.com/api/section/pixel-card?username=danrleyof&i=1&r=Cloud-Fragment&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="49%" alt="Cloud-Fragment: " /></picture></a>
+<a href="https://github.com/danrleyof/CloudHD"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=danrleyof&i=2&r=CloudHD&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" /><img src="https://www.gitskins.com/api/section/pixel-card?username=danrleyof&i=2&r=CloudHD&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="49%" alt="CloudHD: " /></picture></a> <a href="https://github.com/danrleyof/p1e"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=danrleyof&i=3&r=p1e&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" /><img src="https://www.gitskins.com/api/section/pixel-card?username=danrleyof&i=3&r=p1e&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="49%" alt="p1e: P1E agent connector" /></picture></a>
 
-<!--<h1 align="left">
-<img width="100%" src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=40&center=true&vCenter=true&width=800&height=70&duration=4000&lines=Hello!+👋;+MASTERJUDAH+here+🔥+!;"  alt="Typing Animation" style="width:100%"/>-->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=danrleyof&mode=light&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" />
+  <img src="https://www.gitskins.com/api/section/studio-log?username=danrleyof&mode=dark&v=2026-11-11&pv=LPH4Ai7Kdsp38Oib" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-
-<!-- Greeting -->
- <div align="center">
-<!-- Profile Views -->
-<a href="https://github.com/danrleyof" target="_blank">
-  <img src="https://komarev.com/ghpvc/?username=danrleyof&label=Profile%20views&color=111111&style=for-the-badge&logo=github&logoColor=white&Color=black" 
-       alt="Profile Views Badge" /></a>
-
-<!-- Total Stars with GitHub Logo -->
-<a href="https://github.com/danrleyof?tab=repositories&sort=stargazers" target="_blank">
-  <img alt="Total Stars" title="Total stars on GitHub"
-       src="https://img.shields.io/github/stars/danrleyof?style=for-the-badge&label=Stars&color=111111&logo=github" /></a>
-
-<!-- Followers with GitHub Logo -->
-<a href="https://github.com/danrleyof?tab=followers" target="_blank">
-  <img alt="Followers" title="Follow me on GitHub"
-       src="https://img.shields.io/github/followers/danrleyof?style=for-the-badge&label=Followers&color=111111&logo=github" /></a>
-
-</div>
-</br>
-
-<img src="https://github.com/danrleyof/danrleyof/blob/main/pingu.gif" width=300 align="left">
-<div align="center">
-
-**Who Am I?**
-</div>
-
-<div align="justify">
-
-I started programming at the age of 15, creating projects for fun on FiveM servers. At 19, `I served in the Army in the IT field`, which helped me gain discipline and practical experience. The following year, I enrolled in `Software Engineering at the North University of Paraná (UNOPAR)`, fully diving into the world of programming.
-
-Today, my focus is on `Back-End Development`, where I get to work with logic, structure, and performance — things I truly enjoy. In my free time, `I like exploring cybersecurity` and participating in `bug bounties`, always looking to learn and challenge myself.
-
-</div>
-
-</br>
-
-<!-- Gif  -->
-<img align="right" alt="capa-Sobre" width="300" src="https://github.com/danrleyof/danrleyof/blob/main/16bit.gif"></br>
-
-<!-- A Little More About Me -->
- <h3 align="center">
-  <img src="./assets/icons/user-white.svg" width=15>
-  A Little More About Me 
-  <img src="./assets/icons/user-black.svg" width=15>
- </h3>
-
- ⬛ I enjoy being around experienced people who push me to improve.<br>
- ⬜ Currently focused on Back-End development.<br>
- ⬛ Always open to sharing knowledge about programming and tech.<br>
- ⬜ Passionate about cybersecurity and bug bounties in my free time.<br>
- ⬛ Enthusiast of discipline, logic, and building solid systems.
-
-</div>
-<a href="mailto:wellingtondanrley@vk.com">
-  <img width="60px" src="https://play-lh.googleusercontent.com/MaRCSacmqLlbSST5m_sJUb_tE9pTresHYgwpd4gInpcj_NVGbjLCnTe96Yx5zz893bA=w480-h960" alt="Gmail" /></a> 
-  
-  <a href="https://www.linkedin.com/in/wellingtondanrley" target="_blank">
-    <img width="60px" src="https://cdn-icons-png.freepik.com/256/2496/2496097.png?semt=ais_hybrid" alt="LinkedIn" /></a> 
-
-<a href="https://danrley.cloud" target="_blank">
-    <img width="60px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFggf9yNRN9xCYku8XMEkSE0LU9uMhkYbehQ&s" alt="LinkedIn" /></a> 
-
-<a href="https://open.spotify.com/playlist/3toIofy1s8GUjmuTmcL8P2?si=qalyEP0uQFq6EKjEhiovOA" target="_blank">
-  <img width="60px" src="https://cdn.jim-nielsen.com/watchos/512/spotify-music-and-podcasts-2020-03-19.png?rf=1024" alt="Spotify Badge"></a>
-
-<a href="https://x.com/danrleyof" target="_blank">
-  <img width="60px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/X_logo.jpg/1200px-X_logo.jpg" alt="X Badge"></a>
-
-<a href="https://gist.github.com/danrleyof" target="_blank">
-  <img width="60px" src="https://github.com/danrleyof/danrleyof/blob/main/gists.png" alt="Gists Badge"></a>
-  
-  <!--<a href="https://joshuathadi.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" alt="Portfolio" /></a>
--->
-</div></h4>
-
-</div>
-<br/>
-
-<!--Experence and experencing
-<h3 align="center">🔆 Work'ed and Wor'king</h3>
-<div align="center" style="display: flex; gap: 10px;">
-    <img src="https://github.com/JoshuaThadi/JoshuaThadi/blob/main/hom1_rounded.png" alt="UOM Logo" width="350" style="border-radius: 10px;">
-    <img src="https://github.com/JoshuaThadi/JoshuaThadi/blob/main/hom2_rounded.png" alt="HGS Logo" width="355" style="border-radius: 10px;">
-</div>-->
-
-</br>
-
-<!-- git stat-->
-<h3 align="center">
-<img src="./assets/icons/github-white.svg" width=18>
- Github Status 
-<img src="./assets/icons/github-black.svg" width=22>
-</h3>
-
-<br>
-<div align="center">
-  <img width="398" src="https://github-readme-stats.vercel.app/api?username=danrleyof&count_private=true&show_icons=true&theme=nord&rank_icon=github&hide_border=true"/> 
-  <img width="420" src="https://nirzak-streak-stats.vercel.app/?user=danrleyof&theme=nord&hide_border=true" alt="GitHub Streak Stats"><br/>
-
-  
-  <!--<img width="330" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshuathadi&theme=nord&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages">-->
-
-  
-</div>
-
-<br/><br/>
-
-
-
-<!-- lang-->
-<h3 align="center">
- <img src="./assets/icons/stack-white.svg" width=17>
- Languages & tools I Have placed My Hands On
- <img src="./assets/icons/stack-black.svg" width=20>
-</h3>
-
-<br/>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,react,nextjs,figma" /><br>
-    <img src="https://skillicons.dev/icons?i=bootstrap,html,css,vscode,github,git" /><br>
-    <img src="https://skillicons.dev/icons?i=c,kali,arch,ubuntu,python,javascript" /><br>
-    <img src="https://skillicons.dev/icons?i=cpp,vim,debian,pwsh,mysql" /><br>
-</div>
-
-<br/>
-
-
-
-
-<!-- top repo and teck stack-->
-<div align="center">
-
-  <h3>
-   <img src="./assets/icons/bookmark-white.svg" width="12px">
-   Repositories
-   <img src="./assets/icons/bookmark-black.svg" width="14px">
-  </h3></br>
-
-  <div style="display: flex; justify-content: center; gap: 10px;">
-    <a href="https://github.com/danrleyof/pac22-browser">
-        <img width=395 src="https://github-readme-stats.vercel.app/api/pin/?username=danrleyof&repo=pac22-browser&theme=nord&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=ffffff" />
-    </a>
-</div>
-
-<!-- Academic Training  &theme=nord&hide_border=false  theme=light&title_color=ffffff&icon_color=ffffff&text_color=ffffff&bg_color=1c1c1c-->
-<h3 align="center">
-<img src="./assets/icons/graduation-white.svg" width=25>
- Academic Training
-<img src="./assets/icons/graduation-black.svg" width=25>
-</h3>
-<br>
-
-<!-- Academic Badge-->
-<div align="center">
-
-[![badge](https://github-readme-educational-badge.vercel.app/en/badge?name=Universidade%20Norte%20do%20Paraná&course=Software%20Engineering&degree=Bachelor&progress=50%25&img=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ55QsJsjq0FZmgT87x7M8UDfRdvIY7Vhem5aoICcD2ELWxyGqm4MbHUuALRDqckoEhwag&usqp=CAU)]()
-[![badge](https://github-readme-educational-badge.vercel.app/en/badge?name=Technical%20School&course=Systems%20Development&degree=Technical&progress=95%25&img=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-o_hfr7FQhWJMWhp6Dq28IWTvHXpO26XN9Vaq7VC5bTBStXtrcCSP4T5eWWS-aRU11NI&usqp=CAU)]()
-
-[![badge](https://github-readme-educational-badge.vercel.app/en/badge?name=Faculdade%20de%20Informática%20e%20Administração%20Paulista&course=Software%20Engineering&degree=NNO%20Course&progress=35%25&img=https://github.com/danrleyof/danrleyof/blob/main/fiap5.png?raw=true)]()
-[![badge](https://github-readme-educational-badge.vercel.app/en/badge?name=Faculdade%20de%20Informática%20e%20Administração%20Paulista&course=Big%20Data%20e%20Analytics&degree=NNO%20Course&progress=62%25&img=https://github.com/danrleyof/danrleyof/blob/main/fiap5.png?raw=true)]()
-[![badge](https://github-readme-educational-badge.vercel.app/en/badge?name=Udemy&course=ReactJS%2018%20e%20TypeScript&degree=NNO%20Course&progress=100%25&img=https://foxfio.com/wp-content/uploads/2023/05/Udemy-Personal-Plan-foxfiocom.png)]()
-
-<!-- vsc -->
-<h3 align="center">Vibe</h3>
-
-<p align="center">
-  <a href="https://vsco.co/danrleyof/"> <img align="center" src="https://github.com/danrleyof/danrleyof/blob/main/vsc4.png" height="60" width="180" alt="danrleyof" /></a>
-</p>
-
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=White&height=80&section=footer"
-    width="100%" 
-  />
-</p>
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
