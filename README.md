@@ -30,10 +30,4 @@
   <img src="assets/pixel-studio/studio-log-dark.svg" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<p align="center">
-  <img src="assets/badges/pair-extraordinaire.png" width="84" alt="Pair Extraordinaire" title="Pair Extraordinaire" />
-  <img src="assets/badges/heart-on-your-sleeve.png" width="84" alt="Heart On Your Sleeve" title="Heart On Your Sleeve" />
-  <img src="assets/badges/open-sourcerer.png" width="84" alt="Open Sourcerer" title="Open Sourcerer" />
-</p>
-
 <sub>Pixel Studio · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
