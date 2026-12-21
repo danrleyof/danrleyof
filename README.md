@@ -30,4 +30,4 @@
   <img src="assets/pixel-studio/studio-log-dark.svg" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<sub>Pixel Studio · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<sub>Cavalo de Troia = "Ei, vem ver o novo protetor de tela que eu instalei!" <picture><source media="(prefers-color-scheme: light)" srcset="assets/pixel-studio/footer-hat-light.svg" /><img src="assets/pixel-studio/footer-hat-dark.svg" height="14" alt="Chapéu" /></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/pixel-studio/footer-dots-light.svg" /><img src="assets/pixel-studio/footer-dots-dark.svg" height="14" alt="Cinco pontos" /></picture></sub>
